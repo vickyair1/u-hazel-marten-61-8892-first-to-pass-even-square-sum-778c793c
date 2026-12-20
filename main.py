@@ -1,9 +1,9 @@
 """Sum of squares of the even integers in /input/<id>.in -> /output/<id>.out.
 
-Parity is read from each token's last digit byte, so odd integers --
-including 1,000-digit ones -- are never converted; only evens go
-through int() and exact big-integer squaring. Splitting on any
-whitespace accepts a missing final line feed and stray spacing.
+Each token's parity comes from its final digit byte, so odd values --
+even thousand-digit ones -- skip conversion entirely; evens alone are
+parsed with int() and squared exactly as big integers. Whitespace
+splitting tolerates a missing trailing newline and irregular spacing.
 """
 
 import os
